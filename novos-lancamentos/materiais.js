@@ -594,5 +594,12 @@ window.MATERIAIS = {
       "url": "https://zff-books.zffrealty.workers.dev/atelie.pdf?v=1795613279",
       "titulo": "Book Ateliê"
     }
+  },
+  "toplife-taquaral": {
+    "fotos": 25,
+    "book": {
+      "url": "https://zff-books.zffrealty.workers.dev/toplife-taquaral.pdf?v=1797259250",
+      "titulo": "Book TopLife Taquaral"
+    }
   }
 };

@@ -266,6 +266,11 @@ window.LANCAMENTOS = [
     lazer:["Piscina no rooftop","Lounge com fireplace","Quadra de areia","Academia e espaço funcional","Brinquedoteca","Playground","Espaço gourmet e salão de festas"],
     cmp:{ter:"2.600 m²", tor:"1", un:"103", dif:"Depósito por unidade · lazer no rooftop"} },
 
+  { n:"TopLife Taquaral", c:"TopLife", b:"Taquaral", t:"apto", m:[59.02,73.01], d:[2,3], suite:true, v:"1 e 2", e:"2029-12", el:"A confirmar", p:[], vis:"nenhum", vo:"A confirmar",
+    tip:"59,02 m²: 2 dorms (1 suíte), sala ampliada e cozinha integrada, 1 vaga · 73,01 m²: 3 dorms (1 suíte) ou 2 dorms com sala ampliada (parede removível), 2 vagas · todas com varanda gourmet com ponto para churrasqueira a gás",
+    ficha:[["Unidades","199 em 2 torres (100 na torre 1 e 99 na torre 2)"],["Pavimentos","Térreo + 12 tipos"],["Terreno","7.264,75 m²"],["Vagas","309 + 6 PcD em edifício-garagem · 1 vaga no 59 m² e 2 vagas no 73 m² · 8 vagas para motos"],["Arquitetura","Primi&Appoloni Arquitetura"],["Unidade","Varanda gourmet integrada à cozinha · persianas com blackout nos dormitórios · infra para ar-condicionado · aquecimento a gás · piso laminado nas salas e dormitórios"],["Localização","2 min da Lagoa do Taquaral · 5 min do Mackenzie · 8 min da Unicamp · 10 min do Shopping Dom Pedro"]],
+    lazer:["Piscina adulto com raia","Piscina recreativa com prainha","Deck molhado e solário","Gazebo","Espaço gourmet","Salão de festas com bar","Churrasqueira junto à quadra","Quadra esportiva","Espaço fitness","Fitness outdoor","Brinquedoteca","Playground","Espaço games","Coworking","Praça central","Pet place","Marketplace","Lavanderia","Espaço delivery","Bicicletário","Espaço Uber"],
+    cmp:{ter:"7.264,75 m²", tor:"2 + edifício-garagem", un:"199", var:"Varanda gourmet com ponto para churrasqueira a gás", dif:"Persianas integradas com blackout · infra para ar-condicionado · aquecimento a gás · opção de sala ampliada · mais de 20 itens de lazer"} },
   // ── PARQUE PRADO ──────────────────────────────────────
   { n:"Casa Prado", c:"Riva", b:"Parque Prado", t:"apto", m:[69,96], d:[2,3], v:"1 e 2", e:"2028-08", p:[[69,750],[96,1000]], vis:"stand_dec" },
   { n:"Florae Jambeiro", c:"Vitta", b:"Parque Prado", t:"apto", m:[42.99,45.02], d:[2,2], v:"1", e:"2028-12", p:[[null,340]], vis:"virtual",

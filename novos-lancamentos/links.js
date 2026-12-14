@@ -52,6 +52,7 @@ window.LINKS_CLIENTE = {
  "blend": "https://lancamentos.zffrealty.workers.dev/blend-3737a9/",
  "sensia-taquaral": "https://lancamentos.zffrealty.workers.dev/sensia-taquaral-3970a4/",
  "yees-taquaral": "https://lancamentos.zffrealty.workers.dev/yees-taquaral-ddbfc1/",
+ "toplife-taquaral": "https://lancamentos.zffrealty.workers.dev/toplife-taquaral-eb5607/",
  "casa-prado": "https://lancamentos.zffrealty.workers.dev/casa-prado-d810f2/",
  "florae-jambeiro": "https://lancamentos.zffrealty.workers.dev/florae-jambeiro-622e6b/",
  "portal-dos-jatobas": "https://lancamentos.zffrealty.workers.dev/portal-dos-jatobas-e40e0d/",
