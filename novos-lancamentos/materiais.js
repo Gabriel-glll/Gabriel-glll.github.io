@@ -596,6 +596,16 @@ window.MATERIAIS = {
     }
   },
   "toplife-taquaral": {
+    "tabela": [
+      {
+        "url": "materiais/toplife-taquaral/tabela/tabela-toplife-taquaral-2026-10.pdf",
+        "titulo": "Tabela Out/2026 — corretores (Torres 1 e 2)"
+      },
+      {
+        "url": "materiais/toplife-taquaral/tabela/tabela-toplife-taquaral-2026-10.xlsx",
+        "titulo": "Tabela Out/2026 — planilha original (Excel)"
+      }
+    ],
     "fotos": 25,
     "book": {
       "url": "https://zff-books.zffrealty.workers.dev/toplife-taquaral.pdf?v=1797259250",
